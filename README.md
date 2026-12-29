@@ -15,7 +15,7 @@ This is a static, bilingual (Arabic / English) site for the App Store **Marketin
 
 ## Before publishing: 2 replacements
 
-1. **Support e-mail.** Replace every `alhassan.mu@gmail.com` placeholder in `privacy.html`, `support.html` and `terms.html`, including the `mailto:` links:
+1. **Support e-mail.** Contact goes through hassma0k.github.io/contact, not an e-mail address in `privacy.html`, `support.html` and `terms.html`, including the `mailto:` links:
    ```bash
    grep -rl "\[SUPPORT_EMAIL\]" . | xargs sed -i 's/\[SUPPORT_EMAIL\]/you@example.com/g'
    ```
